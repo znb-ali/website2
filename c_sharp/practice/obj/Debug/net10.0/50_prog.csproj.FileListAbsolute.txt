@@ -1,0 +1,14 @@
+/Users/zainab/kiet/c_sharp/50_prog/bin/Debug/net10.0/50_prog
+/Users/zainab/kiet/c_sharp/50_prog/bin/Debug/net10.0/50_prog.deps.json
+/Users/zainab/kiet/c_sharp/50_prog/bin/Debug/net10.0/50_prog.runtimeconfig.json
+/Users/zainab/kiet/c_sharp/50_prog/bin/Debug/net10.0/50_prog.dll
+/Users/zainab/kiet/c_sharp/50_prog/bin/Debug/net10.0/50_prog.pdb
+/Users/zainab/kiet/c_sharp/50_prog/obj/Debug/net10.0/50_prog.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zainab/kiet/c_sharp/50_prog/obj/Debug/net10.0/50_prog.AssemblyInfoInputs.cache
+/Users/zainab/kiet/c_sharp/50_prog/obj/Debug/net10.0/50_prog.AssemblyInfo.cs
+/Users/zainab/kiet/c_sharp/50_prog/obj/Debug/net10.0/50_prog.csproj.CoreCompileInputs.cache
+/Users/zainab/kiet/c_sharp/50_prog/obj/Debug/net10.0/50_prog.dll
+/Users/zainab/kiet/c_sharp/50_prog/obj/Debug/net10.0/refint/50_prog.dll
+/Users/zainab/kiet/c_sharp/50_prog/obj/Debug/net10.0/50_prog.pdb
+/Users/zainab/kiet/c_sharp/50_prog/obj/Debug/net10.0/50_prog.genruntimeconfig.cache
+/Users/zainab/kiet/c_sharp/50_prog/obj/Debug/net10.0/ref/50_prog.dll

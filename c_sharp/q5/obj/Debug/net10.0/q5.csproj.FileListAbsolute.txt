@@ -1,0 +1,14 @@
+/Users/zainab/kiet/c_sharp/q5/bin/Debug/net10.0/q5
+/Users/zainab/kiet/c_sharp/q5/bin/Debug/net10.0/q5.deps.json
+/Users/zainab/kiet/c_sharp/q5/bin/Debug/net10.0/q5.runtimeconfig.json
+/Users/zainab/kiet/c_sharp/q5/bin/Debug/net10.0/q5.dll
+/Users/zainab/kiet/c_sharp/q5/bin/Debug/net10.0/q5.pdb
+/Users/zainab/kiet/c_sharp/q5/obj/Debug/net10.0/q5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zainab/kiet/c_sharp/q5/obj/Debug/net10.0/q5.AssemblyInfoInputs.cache
+/Users/zainab/kiet/c_sharp/q5/obj/Debug/net10.0/q5.AssemblyInfo.cs
+/Users/zainab/kiet/c_sharp/q5/obj/Debug/net10.0/q5.csproj.CoreCompileInputs.cache
+/Users/zainab/kiet/c_sharp/q5/obj/Debug/net10.0/q5.dll
+/Users/zainab/kiet/c_sharp/q5/obj/Debug/net10.0/refint/q5.dll
+/Users/zainab/kiet/c_sharp/q5/obj/Debug/net10.0/q5.pdb
+/Users/zainab/kiet/c_sharp/q5/obj/Debug/net10.0/q5.genruntimeconfig.cache
+/Users/zainab/kiet/c_sharp/q5/obj/Debug/net10.0/ref/q5.dll

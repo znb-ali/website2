@@ -1,0 +1,14 @@
+/Users/zainab/kiet/c_sharp/q4/bin/Debug/net10.0/q4
+/Users/zainab/kiet/c_sharp/q4/bin/Debug/net10.0/q4.deps.json
+/Users/zainab/kiet/c_sharp/q4/bin/Debug/net10.0/q4.runtimeconfig.json
+/Users/zainab/kiet/c_sharp/q4/bin/Debug/net10.0/q4.dll
+/Users/zainab/kiet/c_sharp/q4/bin/Debug/net10.0/q4.pdb
+/Users/zainab/kiet/c_sharp/q4/obj/Debug/net10.0/q4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zainab/kiet/c_sharp/q4/obj/Debug/net10.0/q4.AssemblyInfoInputs.cache
+/Users/zainab/kiet/c_sharp/q4/obj/Debug/net10.0/q4.AssemblyInfo.cs
+/Users/zainab/kiet/c_sharp/q4/obj/Debug/net10.0/q4.csproj.CoreCompileInputs.cache
+/Users/zainab/kiet/c_sharp/q4/obj/Debug/net10.0/q4.dll
+/Users/zainab/kiet/c_sharp/q4/obj/Debug/net10.0/refint/q4.dll
+/Users/zainab/kiet/c_sharp/q4/obj/Debug/net10.0/q4.pdb
+/Users/zainab/kiet/c_sharp/q4/obj/Debug/net10.0/q4.genruntimeconfig.cache
+/Users/zainab/kiet/c_sharp/q4/obj/Debug/net10.0/ref/q4.dll

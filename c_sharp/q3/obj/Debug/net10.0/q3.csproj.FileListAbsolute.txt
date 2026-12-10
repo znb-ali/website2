@@ -1,0 +1,14 @@
+/Users/zainab/kiet/c_sharp/q3/bin/Debug/net10.0/q3
+/Users/zainab/kiet/c_sharp/q3/bin/Debug/net10.0/q3.deps.json
+/Users/zainab/kiet/c_sharp/q3/bin/Debug/net10.0/q3.runtimeconfig.json
+/Users/zainab/kiet/c_sharp/q3/bin/Debug/net10.0/q3.dll
+/Users/zainab/kiet/c_sharp/q3/bin/Debug/net10.0/q3.pdb
+/Users/zainab/kiet/c_sharp/q3/obj/Debug/net10.0/q3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/zainab/kiet/c_sharp/q3/obj/Debug/net10.0/q3.AssemblyInfoInputs.cache
+/Users/zainab/kiet/c_sharp/q3/obj/Debug/net10.0/q3.AssemblyInfo.cs
+/Users/zainab/kiet/c_sharp/q3/obj/Debug/net10.0/q3.csproj.CoreCompileInputs.cache
+/Users/zainab/kiet/c_sharp/q3/obj/Debug/net10.0/q3.dll
+/Users/zainab/kiet/c_sharp/q3/obj/Debug/net10.0/refint/q3.dll
+/Users/zainab/kiet/c_sharp/q3/obj/Debug/net10.0/q3.pdb
+/Users/zainab/kiet/c_sharp/q3/obj/Debug/net10.0/q3.genruntimeconfig.cache
+/Users/zainab/kiet/c_sharp/q3/obj/Debug/net10.0/ref/q3.dll
