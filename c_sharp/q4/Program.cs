@@ -4,26 +4,41 @@ class Program
 {
     public static void Main()
     {
-        int smallest = int.MaxValue;
-        int largest = int.MinValue;
+        int n;
+        int smallest, largest;
 
-        for (int i = 1; i <= 5; i++)
+        Console.WriteLine("How many numbers do you want to enter?");
+        n = Convert.ToInt32(Console.ReadLine());
+
+        if (n > 0)
         {
-            Console.WriteLine("Enter number " + i);
-            int num = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Enter number 1:");
+            n = Convert.ToInt32(Console.ReadLine());
 
-            if (num < smallest)
-            {
-                smallest = num;
-            }
+            smallest = n;
+            largest = n;
 
-            if (num > largest)
+            for (int i = 2; i <= n; i++)
             {
-                largest = num;
+                Console.WriteLine("Enter number " + i + ":");
+                n = Convert.ToInt32(Console.ReadLine());
+
+                if (n < smallest)
+                {
+                    smallest = n;
+                }
+
+                if (n > largest)
+                {
+                    largest = n;
+                }
             }
+            Console.WriteLine("Smallest = " + smallest);
+            Console.WriteLine("Largest = " + largest);
         }
-
-        Console.WriteLine("Smallest number: " + smallest);
-        Console.WriteLine("Largest number: " + largest);
+        else
+        {
+            Console.WriteLine("Invalid Input");
+        }
     }
 }

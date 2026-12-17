@@ -1,21 +1,20 @@
 ﻿using System;
-
 class Program
 {
-    public static void Main()
+    static void Main()
     {
+        int binary, decimalNumber = 0;
+        int remainder;
+        int power = 1;
         Console.WriteLine("Enter a binary number:");
-        string binary = Console.ReadLine()!;
-
-        int decimalNumber = 0;
-
-        for (int i = 0; i < binary.Length; i++)
+        binary = Convert.ToInt32(Console.ReadLine());
+        while (binary > 0)
         {
-            int digit = binary[i] - '0';
-
-            decimalNumber = decimalNumber * 2 + digit;
+            remainder = binary % 10;
+            decimalNumber = decimalNumber + (remainder * power);
+            power = power * 2;
+            binary = binary / 10;
         }
-
-        Console.WriteLine("Decimal number: " + decimalNumber);
+        Console.WriteLine("Decimal Number = " + decimalNumber);
     }
 }
